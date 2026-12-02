@@ -67,3 +67,17 @@ vless://f72a1c13-8f4d-41f8-b481-4b1f753b1f8f@writer.com:2083?encryption=none&sec
 vless://27f314e3-aa98-4458-973a-999f36a4e905@weights.gg:2087?encryption=none&security=tls&sni=1sdKrA3af3ePA3Y.28Ms3C3lC8.WorkERs.DEv&fp=chrome&type=ws&host=1sdKrA3af3ePA3Y.28Ms3C3lC8.WorkERs.DEv&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-25%20-%202087
 
 vless://a36e5da7-4832-4dd1-9db4-2801fcaf0f77@heygen.com:2096?encryption=none&security=tls&sni=ltSxZP9c.eeft72lt9n.wORkers.DEV&fp=chrome&type=ws&host=ltSxZP9c.eeft72lt9n.wORkers.DEV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-26%20-%202096
+
+vless://d00dabf9-6006-4802-852b-d3e601670833@phind.com:80?encryption=none&type=ws&host=DoAcT6ynUu.b6xf02Y9rr.WoRkErS.Dev&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-121%20-%2080
+
+vless://6827438b-5064-4e18-b73d-b62ab6dde4ba@you.com:8080?encryption=none&type=ws&host=Sm8uxQk5G.8P4fjyb8sN.WOrKeRs.DEv&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-122%20-%208080
+
+vless://0f69eb5a-9139-4b58-ad2a-774e90a3a87e@ente.io:8880?encryption=none&type=ws&host=AT2hNUH3ZG.0lgCBel1PW.wOrKeRS.dEV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-123%20-%208880
+
+vless://e08d23d8-269d-42b4-afc8-6695b1e0af93@ente.photos:2052?encryption=none&type=ws&host=X7sai8s455Rxfk.Bcv4W6emBT.woRKERs.DEV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-124%20-%202052
+
+vless://21bdd9c2-64e4-4127-a80b-ecf41f2f8031@git-scm.com:2082?encryption=none&type=ws&host=9hpPs8FS3A5708nXrh.04YS457hUG.wORKeRs.DEV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-125%20-%202082
+
+vless://f3379397-4bb6-4a70-a703-581946bacc00@yarnpkg.com:2086?encryption=none&type=ws&host=n32I30gj.x6MnH84uDJ.woRkErs.deV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-126%20-%202086
+
+vless://d4b1a90b-ed81-488a-bd05-bd6bf593d4b8@bun.sh:2095?encryption=none&type=ws&host=5PHeKZxCT5K.tlZyVr8YI7.wOrkERS.dEv&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-127%20-%202095
