@@ -68,4 +68,4 @@ trojan://vMHxpPhmxUGE@openai.com:2086?type=ws&host=wetFLeagidc-BUuheija-t2.wet-f
 trojan://EjBOuETBrR3N@openai.com:2095?type=ws&host=doEq91r6hg-fzSn7cpE-t3.doeQ91r6Hg.WorkErs.dEV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol#@Trojan-Worker-117%20-%202095
 trojan://AtfcIAsOBFmQ@neon.tech:80?type=ws&host=jaHIpa-s8zltf9c-t2.JAhipa.woRKers.deV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol#@Trojan-Worker-121%20-%2080
 trojan://wCxoDFUBrRHL@railway.app:8080?type=ws&host=pOisedfInchnLat-AhkyDOp7-t1.poiSed-fInch-nlat.wOrkers.Dev&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol#@Trojan-Worker-122%20-%208080
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.219:8080#@82.38.31.219-BeePass
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#@82.38.31.207-BeePass
