@@ -2,7 +2,7 @@ vless://0a5df297-511f-411f-91a4-b7c86caec831@postmarkapp.com:443?encryption=none
 
 vless://36e63f00-5f34-42e2-8da8-eba5c42c2fb8@buydomains.com:8443?encryption=none&security=tls&sni=0f6js49vMl6wTaiqv.875fp4fNic.wOrkers.deV&fp=chrome&type=ws&host=0f6js49vMl6wTaiqv.875fp4fNic.wOrkers.deV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-02%20-%208443
 
-vless://eb0bc4e6-1e55-443e-9a69-1902c256f04b@workos.com:2053?encryption=none&security=tls&sni=kAmRAN03-A130Yz-3.KAMRAn-03.WoRkers.deV&fp=chrome&type=ws&host=kAmRAN03-A130Yz-3.KAMRAn-03.WoRkers.deV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-03%20-%202053
+vless://8ccfaee8-d991-4218-8062-63c7a13c45e4@workos.com:2053?encryption=none&security=tls&sni=F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev&fp=chrome&type=ws&host=F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-03%20-%202053
 
 vless://c942414d-8760-45c2-b654-bf09c151560e@crisp.chat:2083?encryption=none&security=tls&sni=kAmRaN04-QmWtLv-2.kAmRaN-04.wOrKeRs.dEv&fp=chrome&type=ws&host=kAmRaN04-QmWtLv-2.kAmRaN-04.wOrKeRs.dEv&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-04%20-%202083
 
@@ -14,7 +14,7 @@ vless://6eb14ced-a81a-4c35-b242-72c18559127f@www.speedtest.net:80?encryption=non
 
 vless://396c2936-9c74-4be1-9439-ae292416d32f@midjourney.com:8080?encryption=none&type=ws&host=isL712gX17.Nfxxf7DVXH.WorKERs.dEv&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-102%20-%208080
 
-vless://eb0bc4e6-1e55-443e-9a69-1902c256f04b@www.speedtest.net:8880?encryption=none&type=ws&host=kAmRAN03-A130Yz-3.KAMRAn-03.WoRkers.deV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-103%20-%208880
+vless://97c236ff-b70f-4ac6-bbb9-25b1ea92670e@www.speedtest.net:8880?encryption=none&type=ws&host=19VGHkP0HhBM.R03OM2tJnz.WORkErS.dev&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-103%20-%208880
 
 vless://d2f3a573-558c-4a0f-b629-b8a66ac2701c@bolt.new:2052?encryption=none&type=ws&host=7M93FrmqJ40.v1mkyKULHt.workERS.DEV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-104%20-%202052
 
@@ -32,7 +32,7 @@ vless://c992c498-40f8-4a87-9a1c-9e94f9ea1c07@udemy.com:8443?encryption=none&secu
 
 vless://aa94bcb0-2c60-4f33-8f28-d884f80d7ea0@researchgate.net:2053?encryption=none&security=tls&sni=raYan13-q7QMnvs8-v2.raYAn-13.woRKers.deV&fp=chrome&type=ws&host=raYan13-q7QMnvs8-v2.raYAn-13.woRKers.deV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-13%20-%202053
 
-vless://b398ddde-edd8-4ba9-a218-eebd136913ad@fontawesome.com:2083?encryption=none&security=tls&sni=ZGqHW1lxrVKVdFe0t.17ys7jQ251.woRKeRs.DEV&fp=chrome&type=ws&host=ZGqHW1lxrVKVdFe0t.17ys7jQ251.woRKeRs.DEV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-14%20-%202083
+vless://f06b7460-1371-4dfa-a37d-be983ae74827@researchgate.net:2083?encryption=none&security=tls&sni=q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv&fp=chrome&type=ws&host=q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-14%20-%202083
 
 vless://68175d39-eed0-41d1-9d29-92905b21ad39@unpkg.com:2087?encryption=none&security=tls&sni=VYof056Gf.954l4YY332.WoRKERs.DeV&fp=chrome&type=ws&host=VYof056Gf.954l4YY332.WoRKERs.DeV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-15%20-%202087
 
@@ -51,10 +51,6 @@ vless://fe5c00e8-b050-402e-adb6-3ad0a7b8a8e5@tally.so:2082?encryption=none&type=
 vless://3edd13d1-7448-4ff6-9857-414c798b7fde@arc.net:2086?encryption=none&type=ws&host=DarYa-e4o6Co27-v2.DarYa-f6c.workErs.deV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-116%20-%202086
 
 vless://41c793b3-d556-4bd2-83c6-68ddcbe469ba@postmarkapp.com:2095?encryption=none&type=ws&host=1W2PcAwE.b9aA872OX8.woRKErs.dEV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-117%20-%202095
-
-vless://67a0bfd7-7a0d-4de5-b783-6eada7c44c9c@whimsical.com:443?encryption=none&security=tls&sni=QckD2j3WP9OcQi5Z8bdRHDu-OX.KAmrAN-24.wOrKERs.deV&fp=chrome&type=ws&host=QckD2j3WP9OcQi5Z8bdRHDu-OX.KAmrAN-24.wOrKERs.deV&path=/vl/zx3CqiuZnKMdkayTjxq&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#Vless-Worker-01-443-AI-AWS-USA-EAST-01
-
-vless://f61f8523-e177-448d-81a5-f43da60c5dcb@openai.com:443?encryption=none&security=tls&sni=622G99c-zJ2r5AuM2X.KamRAn-26.WoRKErs.Dev&fp=chrome&type=ws&host=622G99c-zJ2r5AuM2X.KamRAn-26.WoRKErs.Dev&path=/vl/8gTNgG6JeMa7KTeQ&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#Vless-Worker-01-443-AI-AZURE-USA-EAST-01
 
 vless://528dbfe8-d8bc-4fc6-b043-7f8997cffbfe@inference.ai:443?encryption=none&security=tls&sni=fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV&fp=chrome&type=ws&host=fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV&path=/&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol&packetEncoding=xudp#@Vless-Worker-21%20-%20443
 
