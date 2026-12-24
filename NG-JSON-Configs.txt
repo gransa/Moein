@@ -1,29 +1,29 @@
 [
   {
-    "remarks": "🌴 1 VLESS - TLS LB 🔥 20:11",
+    "remarks": "🌴 1 VLESS - TLS LB 🔥 01:12",
     "log": {
       "loglevel": "warning"
     },
     "dns": {
       "servers": [
         {
-          "address": "https://odvr.nic.cz/dns-query",
+          "address": "https://freedns.controld.com/p0",
           "tag": "remote-dns-1"
         },
         {
-          "address": "https://doh.pub/dns-query",
+          "address": "https://security.cloudflare-dns.com/dns-query",
           "tag": "remote-dns-2"
         },
         {
-          "address": "tls://dns11.quad9.net:853",
+          "address": "tls://dns.nextdns.io:853",
           "tag": "remote-dns-3"
         },
         {
-          "address": "https://dns64.cloudflare-dns.com/dns-query",
+          "address": "quic://78.47.71.194",
           "tag": "remote-dns-4"
         },
         {
-          "address": "tcp://94.140.14.59:853",
+          "address": "https://94.140.14.140/dns-query",
           "tag": "remote-dns-5"
         },
         {
@@ -37,7 +37,7 @@
           "skipFallback": false
         },
         {
-          "address": "10.202.10.202",
+          "address": "178.22.122.101",
           "domains": [
             "geosite:category-ir"
           ],
@@ -47,7 +47,7 @@
           "skipFallback": false
         },
         {
-          "address": "1.0.0.1",
+          "address": "208.67.220.220",
           "domains": [
             "geosite:category-ir"
           ],
@@ -96,11 +96,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.16.15.28",
-              "port": 2053,
+              "address": "172.67.74.220",
+              "port": 2083,
               "users": [
                 {
-                  "id": "8ccfaee8-d991-4218-8062-63c7a13c45e4",
+                  "id": "cc94ddd9-6152-4d1c-be0c-efd28f82970d",
                   "encryption": "none",
                   "level": 8
                 }
@@ -115,14 +115,14 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev",
+            "host": "0EWComHw6DeMCY1.Cs64GFEEwV.WorkERS.deV",
             "path": "/"
           },
           "tlsSettings": {
             "allowInsecure": false,
             "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "E85F0C8913ED6E4462C4CB2911E71A5A71096FBDB413A013854B034B9AC9A48A",
-            "serverName": "F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev",
+            "pinnedPeerCertSha256": "0656BA07FC7B1DEF6FCE1B0B4D86BE7ACA2FD2814D5B81608D865AA698443EDE",
+            "serverName": "0EWComHw6DeMCY1.Cs64GFEEwV.WorkERS.deV",
             "show": false
           }
         },
@@ -133,229 +133,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.16.3.189",
-              "port": 2087,
-              "users": [
-                {
-                  "id": "51162c7a-c289-4a6a-abdb-6629f9b515cf",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "2E5193ECDB3E7C78A4583EC313BECC2955647F024611DDB12C1F2366F0026C3F",
-            "serverName": "m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV",
-            "show": false
-          }
-        },
-        "tag": "prox-2"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.16.239.191",
-              "port": 2096,
-              "users": [
-                {
-                  "id": "10f9e4aa-ac9a-4d65-89c9-2980747fa2e9",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "5Pde8cUl2.KSyQOXSt0j.wORKERs.DEv",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "1B1C9051C9F6B0DAFDF905E25324F50DCB1BAA45AC9B03669B76B362A46CA10A",
-            "serverName": "5Pde8cUl2.KSyQOXSt0j.wORKERs.DEv",
-            "show": false
-          }
-        },
-        "tag": "prox-3"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.26.12.21",
-              "port": 2087,
-              "users": [
-                {
-                  "id": "2a65f1a7-01f1-4df5-83e8-6f36f3048478",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "5zc7fw9vuNxyH9Awl.i1EisQ7H9p.wORKErs.dEv",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "2C7E286861FC56416EC6D6BDDC048EDF7023564B88695B769A3664EC4D0C82E4",
-            "serverName": "5zc7fw9vuNxyH9Awl.i1EisQ7H9p.wORKErs.dEv",
-            "show": false
-          }
-        },
-        "tag": "prox-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "13.249.182.37",
-              "port": 2053,
-              "users": [
-                {
-                  "id": "7ed03f3b-4969-4dde-a14e-adb25efdd54e",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "ZtB33d2rM2aNzz2.QY47UwUbwJ.wORkers.dEv",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "8F19808D6C1E4C045D248BCD1DF7BCFC0DA46DFFF6B26DF49582704A7B475C3A",
-            "serverName": "ZtB33d2rM2aNzz2.QY47UwUbwJ.wORkers.dEv",
-            "show": false
-          }
-        },
-        "tag": "prox-5"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.13.15",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "79e9e299-2111-41ee-bb0f-89ca828d702b",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "75TfgW6TkQ.wvSmRjYWB5.wOrKERS.DEV",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "349177E612A770B43FA94E79AF479C6FC077DFA84A005123D8579CDB423EA046",
-            "serverName": "75TfgW6TkQ.wvSmRjYWB5.wOrKERS.DEV",
-            "show": false
-          }
-        },
-        "tag": "prox-6"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.20.14.96",
-              "port": 443,
-              "users": [
-                {
-                  "id": "9f520a39-de65-4fdb-98c6-3d54d23519d6",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "51CR52cL1AB.T5s8aRG008.WorKeRS.deV",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "76504255B5BD0C90413D6B25A8A75CC628B02F4864AED5E69816BF9283EDE5A1",
-            "serverName": "51CR52cL1AB.T5s8aRG008.WorKeRS.deV",
-            "show": false
-          }
-        },
-        "tag": "prox-7"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.13.51",
+              "address": "104.20.41.79",
               "port": 2083,
               "users": [
                 {
@@ -385,18 +163,18 @@
             "show": false
           }
         },
-        "tag": "prox-8"
+        "tag": "prox-2"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "104.17.70.206",
-              "port": 8443,
+              "address": "104.26.9.90",
+              "port": 2096,
               "users": [
                 {
-                  "id": "d2a5ef3c-c6ee-4ea3-8e6b-411082fb81ca",
+                  "id": "a36e5da7-4832-4dd1-9db4-2801fcaf0f77",
                   "encryption": "none",
                   "level": 8
                 }
@@ -411,99 +189,25 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "NzLa52RmyjQ7KWZ.hquioIwLaH.WorKErs.deV",
+            "host": "ltSxZP9c.eeft72lt9n.wORkers.DEV",
             "path": "/"
           },
           "tlsSettings": {
             "allowInsecure": false,
             "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "3340CD24B05310414617719221928F3C99B565A4374A3B4EB2BEB6D36F7ECB03",
-            "serverName": "NzLa52RmyjQ7KWZ.hquioIwLaH.WorKErs.deV",
+            "pinnedPeerCertSha256": "74A2747E179BA93F8310D0D358DB3B4F34A7D422A969F432BAD2519A2EF61F0F",
+            "serverName": "ltSxZP9c.eeft72lt9n.wORkers.DEV",
             "show": false
           }
         },
-        "tag": "prox-9"
+        "tag": "prox-3"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "104.18.156.119",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "b17a2a83-0f43-4167-8003-7d21d58182ae",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "D2805q6Rfldkv.7iQqwi2y6G.WorkeRs.Dev",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "327A1345418A9AE71678E8F3805EF808F65F033AD7FA1B2D75AD1AE036D82AA1",
-            "serverName": "D2805q6Rfldkv.7iQqwi2y6G.WorkeRs.Dev",
-            "show": false
-          }
-        },
-        "tag": "prox-10"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.19.216.50",
-              "port": 2053,
-              "users": [
-                {
-                  "id": "0fef25b5-5d25-4791-8a40-1887b3537a6c",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "9uvvuqYe.644oKZhMeh.WOrkErs.dEv",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "F43F9C9398BF147AE6AEAC8FA3200C4E62A8467BA67DF456C6BE04F7E5B805E3",
-            "serverName": "9uvvuqYe.644oKZhMeh.WOrkErs.dEv",
-            "show": false
-          }
-        },
-        "tag": "prox-11"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.26.4.251",
+              "address": "104.16.169.120",
               "port": 443,
               "users": [
                 {
@@ -533,14 +237,88 @@
             "show": false
           }
         },
-        "tag": "prox-12"
+        "tag": "prox-4"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "172.66.134.117",
+              "address": "104.18.0.22",
+              "port": 8443,
+              "users": [
+                {
+                  "id": "d2a5ef3c-c6ee-4ea3-8e6b-411082fb81ca",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "NzLa52RmyjQ7KWZ.hquioIwLaH.WorKErs.deV",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "3340CD24B05310414617719221928F3C99B565A4374A3B4EB2BEB6D36F7ECB03",
+            "serverName": "NzLa52RmyjQ7KWZ.hquioIwLaH.WorKErs.deV",
+            "show": false
+          }
+        },
+        "tag": "prox-5"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.66.40.139",
+              "port": 2087,
+              "users": [
+                {
+                  "id": "4855c486-f7ad-44eb-9535-51b93866dcc0",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "Vf143ypNzWYXHtb.cdqQKC945L.WorKeRS.dEv",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "A2CB3215C6E9F3232C76EF32AC05F4747902C1727E5E70D7AC98029646228598",
+            "serverName": "Vf143ypNzWYXHtb.cdqQKC945L.WorKeRS.dEv",
+            "show": false
+          }
+        },
+        "tag": "prox-6"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.17.74.206",
               "port": 8443,
               "users": [
                 {
@@ -570,6 +348,228 @@
             "show": false
           }
         },
+        "tag": "prox-7"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.26.9.225",
+              "port": 2096,
+              "users": [
+                {
+                  "id": "ffd8b05a-d476-461d-89cc-d70308d78ba1",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "7Wa4hbAU0Y62MGq.9e5c49HnA2.workErs.DeV",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "250158011A402EAAF0E52DA8CAE4785F0E43704D9F8CF6560CEA43E902B45D1F",
+            "serverName": "7Wa4hbAU0Y62MGq.9e5c49HnA2.workErs.DeV",
+            "show": false
+          }
+        },
+        "tag": "prox-8"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.66.149.185",
+              "port": 2053,
+              "users": [
+                {
+                  "id": "0fef25b5-5d25-4791-8a40-1887b3537a6c",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "9uvvuqYe.644oKZhMeh.WOrkErs.dEv",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "F43F9C9398BF147AE6AEAC8FA3200C4E62A8467BA67DF456C6BE04F7E5B805E3",
+            "serverName": "9uvvuqYe.644oKZhMeh.WOrkErs.dEv",
+            "show": false
+          }
+        },
+        "tag": "prox-9"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "13.249.182.83",
+              "port": 2053,
+              "users": [
+                {
+                  "id": "8ccfaee8-d991-4218-8062-63c7a13c45e4",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "E85F0C8913ED6E4462C4CB2911E71A5A71096FBDB413A013854B034B9AC9A48A",
+            "serverName": "F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev",
+            "show": false
+          }
+        },
+        "tag": "prox-10"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.21.29.40",
+              "port": 2087,
+              "users": [
+                {
+                  "id": "2a65f1a7-01f1-4df5-83e8-6f36f3048478",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "5zc7fw9vuNxyH9Awl.i1EisQ7H9p.wORKErs.dEv",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "2C7E286861FC56416EC6D6BDDC048EDF7023564B88695B769A3664EC4D0C82E4",
+            "serverName": "5zc7fw9vuNxyH9Awl.i1EisQ7H9p.wORKErs.dEv",
+            "show": false
+          }
+        },
+        "tag": "prox-11"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.3.60",
+              "port": 8443,
+              "users": [
+                {
+                  "id": "79e9e299-2111-41ee-bb0f-89ca828d702b",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "75TfgW6TkQ.wvSmRjYWB5.wOrKERS.DEV",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "349177E612A770B43FA94E79AF479C6FC077DFA84A005123D8579CDB423EA046",
+            "serverName": "75TfgW6TkQ.wvSmRjYWB5.wOrKERS.DEV",
+            "show": false
+          }
+        },
+        "tag": "prox-12"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.115.57",
+              "port": 2096,
+              "users": [
+                {
+                  "id": "10f9e4aa-ac9a-4d65-89c9-2980747fa2e9",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "5Pde8cUl2.KSyQOXSt0j.wORKERs.DEv",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "1B1C9051C9F6B0DAFDF905E25324F50DCB1BAA45AC9B03669B76B362A46CA10A",
+            "serverName": "5Pde8cUl2.KSyQOXSt0j.wORKERs.DEv",
+            "show": false
+          }
+        },
         "tag": "prox-13"
       },
       {
@@ -577,7 +577,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.67.68.11",
+              "address": "104.19.230.21",
               "port": 443,
               "users": [
                 {
@@ -614,11 +614,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.18.41.145",
-              "port": 443,
+              "address": "104.18.28.94",
+              "port": 2083,
               "users": [
                 {
-                  "id": "bfbcca95-0a46-458b-8544-278c14f28cfc",
+                  "id": "f06b7460-1371-4dfa-a37d-be983ae74827",
                   "encryption": "none",
                   "level": 8
                 }
@@ -633,14 +633,14 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "CdErmP372e9sb.KqBI5003cA.WorKers.DEv",
+            "host": "q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv",
             "path": "/"
           },
           "tlsSettings": {
             "allowInsecure": false,
             "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "8CDD79970B12DFD7865AB2970333BC4F2CCCBF789397B0ADC36A7715F662A3F1",
-            "serverName": "CdErmP372e9sb.KqBI5003cA.WorKers.DEv",
+            "pinnedPeerCertSha256": "68F3CF31542BB9C842B27BF629D56F8E41461BD58CC5EF57CB9BF7CF35427128",
+            "serverName": "q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv",
             "show": false
           }
         },
@@ -651,7 +651,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.67.74.220",
+              "address": "104.18.41.176",
               "port": 2053,
               "users": [
                 {
@@ -688,118 +688,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.18.41.116",
-              "port": 2096,
-              "users": [
-                {
-                  "id": "daf31a20-feac-44f0-828b-385e0390fdf3",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "dzpwoD64brKn.iw832H37y4.wOrKERS.dev",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "1917F5ACF478A9A5E3186A4C2FB1180091111C0B66C32524635A33F103CE9DBF",
-            "serverName": "dzpwoD64brKn.iw832H37y4.wOrKERS.dev",
-            "show": false
-          }
-        },
-        "tag": "prox-17"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.20.35.133",
-              "port": 2087,
-              "users": [
-                {
-                  "id": "88c978d9-0314-466f-b12e-f9b1f382b43c",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "IfGQXk1M3r684Nag.LoIeDx217T.WoRkeRs.deV",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "9AAF105803E3CD56E5DBDD117E322F58FD363C005B0BB3733DA900E473400862",
-            "serverName": "IfGQXk1M3r684Nag.LoIeDx217T.WoRkeRs.deV",
-            "show": false
-          }
-        },
-        "tag": "prox-18"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.26.1.40",
-              "port": 2096,
-              "users": [
-                {
-                  "id": "ffd8b05a-d476-461d-89cc-d70308d78ba1",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "7Wa4hbAU0Y62MGq.9e5c49HnA2.workErs.DeV",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "250158011A402EAAF0E52DA8CAE4785F0E43704D9F8CF6560CEA43E902B45D1F",
-            "serverName": "7Wa4hbAU0Y62MGq.9e5c49HnA2.workErs.DeV",
-            "show": false
-          }
-        },
-        "tag": "prox-19"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.19.229.21",
+              "address": "13.249.182.37",
               "port": 2083,
               "users": [
                 {
@@ -829,18 +718,18 @@
             "show": false
           }
         },
-        "tag": "prox-20"
+        "tag": "prox-17"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "104.18.2.67",
-              "port": 2087,
+              "address": "104.20.15.96",
+              "port": 2053,
               "users": [
                 {
-                  "id": "4855c486-f7ad-44eb-9535-51b93866dcc0",
+                  "id": "7ed03f3b-4969-4dde-a14e-adb25efdd54e",
                   "encryption": "none",
                   "level": 8
                 }
@@ -855,14 +744,125 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "Vf143ypNzWYXHtb.cdqQKC945L.WorKeRS.dEv",
+            "host": "ZtB33d2rM2aNzz2.QY47UwUbwJ.wORkers.dEv",
             "path": "/"
           },
           "tlsSettings": {
             "allowInsecure": false,
             "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "A2CB3215C6E9F3232C76EF32AC05F4747902C1727E5E70D7AC98029646228598",
-            "serverName": "Vf143ypNzWYXHtb.cdqQKC945L.WorKeRS.dEv",
+            "pinnedPeerCertSha256": "8F19808D6C1E4C045D248BCD1DF7BCFC0DA46DFFF6B26DF49582704A7B475C3A",
+            "serverName": "ZtB33d2rM2aNzz2.QY47UwUbwJ.wORkers.dEv",
+            "show": false
+          }
+        },
+        "tag": "prox-18"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.40.206",
+              "port": 2087,
+              "users": [
+                {
+                  "id": "88c978d9-0314-466f-b12e-f9b1f382b43c",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "IfGQXk1M3r684Nag.LoIeDx217T.WoRkeRs.deV",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "9AAF105803E3CD56E5DBDD117E322F58FD363C005B0BB3733DA900E473400862",
+            "serverName": "IfGQXk1M3r684Nag.LoIeDx217T.WoRkeRs.deV",
+            "show": false
+          }
+        },
+        "tag": "prox-19"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.78.118",
+              "port": 2096,
+              "users": [
+                {
+                  "id": "daf31a20-feac-44f0-828b-385e0390fdf3",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "dzpwoD64brKn.iw832H37y4.wOrKERS.dev",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "1917F5ACF478A9A5E3186A4C2FB1180091111C0B66C32524635A33F103CE9DBF",
+            "serverName": "dzpwoD64brKn.iw832H37y4.wOrKERS.dev",
+            "show": false
+          }
+        },
+        "tag": "prox-20"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "208.103.161.1",
+              "port": 443,
+              "users": [
+                {
+                  "id": "9f520a39-de65-4fdb-98c6-3d54d23519d6",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "51CR52cL1AB.T5s8aRG008.WorKeRS.deV",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "76504255B5BD0C90413D6B25A8A75CC628B02F4864AED5E69816BF9283EDE5A1",
+            "serverName": "51CR52cL1AB.T5s8aRG008.WorKeRS.deV",
             "show": false
           }
         },
@@ -873,11 +873,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.64.154.39",
-              "port": 2083,
+              "address": "104.18.28.104",
+              "port": 2087,
               "users": [
                 {
-                  "id": "f06b7460-1371-4dfa-a37d-be983ae74827",
+                  "id": "51162c7a-c289-4a6a-abdb-6629f9b515cf",
                   "encryption": "none",
                   "level": 8
                 }
@@ -892,14 +892,14 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv",
+            "host": "m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV",
             "path": "/"
           },
           "tlsSettings": {
             "allowInsecure": false,
             "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "68F3CF31542BB9C842B27BF629D56F8E41461BD58CC5EF57CB9BF7CF35427128",
-            "serverName": "q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv",
+            "pinnedPeerCertSha256": "2E5193ECDB3E7C78A4583EC313BECC2955647F024611DDB12C1F2366F0026C3F",
+            "serverName": "m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV",
             "show": false
           }
         },
@@ -910,11 +910,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.66.166.3",
-              "port": 2096,
+              "address": "104.26.4.24",
+              "port": 443,
               "users": [
                 {
-                  "id": "a36e5da7-4832-4dd1-9db4-2801fcaf0f77",
+                  "id": "bfbcca95-0a46-458b-8544-278c14f28cfc",
                   "encryption": "none",
                   "level": 8
                 }
@@ -929,14 +929,14 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "ltSxZP9c.eeft72lt9n.wORkers.DEV",
+            "host": "CdErmP372e9sb.KqBI5003cA.WorKers.DEv",
             "path": "/"
           },
           "tlsSettings": {
             "allowInsecure": false,
             "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "74A2747E179BA93F8310D0D358DB3B4F34A7D422A969F432BAD2519A2EF61F0F",
-            "serverName": "ltSxZP9c.eeft72lt9n.wORkers.DEV",
+            "pinnedPeerCertSha256": "8CDD79970B12DFD7865AB2970333BC4F2CCCBF789397B0ADC36A7715F662A3F1",
+            "serverName": "CdErmP372e9sb.KqBI5003cA.WorKers.DEv",
             "show": false
           }
         },
@@ -947,11 +947,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.66.131.208",
-              "port": 2083,
+              "address": "104.16.4.189",
+              "port": 8443,
               "users": [
                 {
-                  "id": "cc94ddd9-6152-4d1c-be0c-efd28f82970d",
+                  "id": "b17a2a83-0f43-4167-8003-7d21d58182ae",
                   "encryption": "none",
                   "level": 8
                 }
@@ -966,14 +966,14 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "0EWComHw6DeMCY1.Cs64GFEEwV.WorkERS.deV",
+            "host": "D2805q6Rfldkv.7iQqwi2y6G.WorkeRs.Dev",
             "path": "/"
           },
           "tlsSettings": {
             "allowInsecure": false,
             "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "0656BA07FC7B1DEF6FCE1B0B4D86BE7ACA2FD2814D5B81608D865AA698443EDE",
-            "serverName": "0EWComHw6DeMCY1.Cs64GFEEwV.WorkERS.deV",
+            "pinnedPeerCertSha256": "327A1345418A9AE71678E8F3805EF808F65F033AD7FA1B2D75AD1AE036D82AA1",
+            "serverName": "D2805q6Rfldkv.7iQqwi2y6G.WorkeRs.Dev",
             "show": false
           }
         },
@@ -1099,7 +1099,7 @@
     }
   },
   {
-    "remarks": "🌴 2 VLESS - TLS AI 🤖 20:11",
+    "remarks": "🌴 2 VLESS - TLS AI 🤖 01:12",
     "dns": {
       "hosts": {
         "domain:googleapis.cn": "googleapis.com",
@@ -1258,124 +1258,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.67.73.105",
-              "port": 2087,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "88c978d9-0314-466f-b12e-f9b1f382b43c",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "9AAF105803E3CD56E5DBDD117E322F58FD363C005B0BB3733DA900E473400862",
-            "serverName": "IfGQXk1M3r684Nag.LoIeDx217T.WoRkeRs.deV",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "IfGQXk1M3r684Nag.LoIeDx217T.WoRkeRs.deV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-1"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "172.67.204.251",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "528dbfe8-d8bc-4fc6-b043-7f8997cffbfe",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "0DC55E6456B7374E3E74034F5B781052FC2B512F2B2D47098E3854E56FA483EF",
-            "serverName": "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-2"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.11.246",
-              "port": 2053,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "8ccfaee8-d991-4218-8062-63c7a13c45e4",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "E85F0C8913ED6E4462C4CB2911E71A5A71096FBDB413A013854B034B9AC9A48A",
-            "serverName": "F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-3"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.16.183.73",
+              "address": "162.159.129.11",
               "port": 443,
               "users": [
                 {
@@ -1403,7 +1286,7 @@
             "path": "/"
           }
         },
-        "tag": "prox-4"
+        "tag": "prox-1"
       },
       {
         "mux": {
@@ -1414,12 +1297,12 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.18.31.170",
-              "port": 443,
+              "address": "172.67.155.3",
+              "port": 2096,
               "users": [
                 {
                   "encryption": "none",
-                  "id": "9f520a39-de65-4fdb-98c6-3d54d23519d6",
+                  "id": "10f9e4aa-ac9a-4d65-89c9-2980747fa2e9",
                   "level": 8
                 }
               ]
@@ -1431,13 +1314,130 @@
           "security": "tls",
           "tlsSettings": {
             "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "76504255B5BD0C90413D6B25A8A75CC628B02F4864AED5E69816BF9283EDE5A1",
-            "serverName": "51CR52cL1AB.T5s8aRG008.WorKeRS.deV",
+            "pinnedPeerCertSha256": "1B1C9051C9F6B0DAFDF905E25324F50DCB1BAA45AC9B03669B76B362A46CA10A",
+            "serverName": "5Pde8cUl2.KSyQOXSt0j.wORKERs.DEv",
             "show": false
           },
           "wsSettings": {
             "headers": {
-              "Host": "51CR52cL1AB.T5s8aRG008.WorKeRS.deV"
+              "Host": "5Pde8cUl2.KSyQOXSt0j.wORKERs.DEv"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-2"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.41.9",
+              "port": 2083,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "4fb0e269-f068-44df-bdd7-73e823a5028c",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "73678ED4FA474F13834851E6DE791CB8F9AA1D0642FCB42525CBBF41C06BD31D",
+            "serverName": "d9jS6Mwr.Ve3czZzLX7.wORkERS.DEV",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "d9jS6Mwr.Ve3czZzLX7.wORkERS.DEV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-3"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "66.33.60.130",
+              "port": 443,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "528dbfe8-d8bc-4fc6-b043-7f8997cffbfe",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "0DC55E6456B7374E3E74034F5B781052FC2B512F2B2D47098E3854E56FA483EF",
+            "serverName": "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-4"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.67.68.208",
+              "port": 2053,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "d33f5c14-93de-4f12-b3d5-02d5a0d2abc3",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "460F175440C2A3DAF9563D5567C79C4868BD32D1A0E840B10CDFA0670973842B",
+            "serverName": "HR1J3Hv2ad.d8sop4rGJR.worKers.DeV",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "HR1J3Hv2ad.d8sop4rGJR.worKers.DeV"
             },
             "path": "/"
           }
@@ -1453,46 +1453,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.64.150.216",
-              "port": 2083,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "f06b7460-1371-4dfa-a37d-be983ae74827",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "68F3CF31542BB9C842B27BF629D56F8E41461BD58CC5EF57CB9BF7CF35427128",
-            "serverName": "q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-6"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.17.74.206",
+              "address": "104.26.4.138",
               "port": 8443,
               "users": [
                 {
@@ -1520,6 +1481,45 @@
             "path": "/"
           }
         },
+        "tag": "prox-6"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.66.1.220",
+              "port": 2083,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "f06b7460-1371-4dfa-a37d-be983ae74827",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "68F3CF31542BB9C842B27BF629D56F8E41461BD58CC5EF57CB9BF7CF35427128",
+            "serverName": "q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv"
+            },
+            "path": "/"
+          }
+        },
         "tag": "prox-7"
       },
       {
@@ -1531,7 +1531,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.24.31.89",
+              "address": "208.103.161.17",
               "port": 2087,
               "users": [
                 {
@@ -1570,12 +1570,12 @@
         "settings": {
           "vnext": [
             {
-              "address": "162.159.153.4",
-              "port": 8443,
+              "address": "104.26.6.214",
+              "port": 2087,
               "users": [
                 {
                   "encryption": "none",
-                  "id": "c992c498-40f8-4a87-9a1c-9e94f9ea1c07",
+                  "id": "88c978d9-0314-466f-b12e-f9b1f382b43c",
                   "level": 8
                 }
               ]
@@ -1587,13 +1587,13 @@
           "security": "tls",
           "tlsSettings": {
             "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "4ECFE2546FDED03F5E652C1C83A5033F697E881286047F82BA307FA187FCFA4D",
-            "serverName": "rayAn09-KimCm71n-v1.RayAn-09.wORkers.DeV",
+            "pinnedPeerCertSha256": "9AAF105803E3CD56E5DBDD117E322F58FD363C005B0BB3733DA900E473400862",
+            "serverName": "IfGQXk1M3r684Nag.LoIeDx217T.WoRkeRs.deV",
             "show": false
           },
           "wsSettings": {
             "headers": {
-              "Host": "rayAn09-KimCm71n-v1.RayAn-09.wORkers.DeV"
+              "Host": "IfGQXk1M3r684Nag.LoIeDx217T.WoRkeRs.deV"
             },
             "path": "/"
           }
@@ -1609,12 +1609,12 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.18.179.120",
-              "port": 2083,
+              "address": "104.16.0.19",
+              "port": 443,
               "users": [
                 {
                   "encryption": "none",
-                  "id": "4fb0e269-f068-44df-bdd7-73e823a5028c",
+                  "id": "9f520a39-de65-4fdb-98c6-3d54d23519d6",
                   "level": 8
                 }
               ]
@@ -1626,13 +1626,13 @@
           "security": "tls",
           "tlsSettings": {
             "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "73678ED4FA474F13834851E6DE791CB8F9AA1D0642FCB42525CBBF41C06BD31D",
-            "serverName": "d9jS6Mwr.Ve3czZzLX7.wORkERS.DEV",
+            "pinnedPeerCertSha256": "76504255B5BD0C90413D6B25A8A75CC628B02F4864AED5E69816BF9283EDE5A1",
+            "serverName": "51CR52cL1AB.T5s8aRG008.WorKeRS.deV",
             "show": false
           },
           "wsSettings": {
             "headers": {
-              "Host": "d9jS6Mwr.Ve3czZzLX7.wORkERS.DEV"
+              "Host": "51CR52cL1AB.T5s8aRG008.WorKeRS.deV"
             },
             "path": "/"
           }
@@ -1648,241 +1648,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.24.196.20",
-              "port": 2087,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "4855c486-f7ad-44eb-9535-51b93866dcc0",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "A2CB3215C6E9F3232C76EF32AC05F4747902C1727E5E70D7AC98029646228598",
-            "serverName": "Vf143ypNzWYXHtb.cdqQKC945L.WorKeRS.dEv",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "Vf143ypNzWYXHtb.cdqQKC945L.WorKeRS.dEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-11"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.37.228",
-              "port": 2083,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "cc94ddd9-6152-4d1c-be0c-efd28f82970d",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "0656BA07FC7B1DEF6FCE1B0B4D86BE7ACA2FD2814D5B81608D865AA698443EDE",
-            "serverName": "0EWComHw6DeMCY1.Cs64GFEEwV.WorkERS.deV",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "0EWComHw6DeMCY1.Cs64GFEEwV.WorkERS.deV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-12"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.12.51",
-              "port": 2053,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "7ed03f3b-4969-4dde-a14e-adb25efdd54e",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "8F19808D6C1E4C045D248BCD1DF7BCFC0DA46DFFF6B26DF49582704A7B475C3A",
-            "serverName": "ZtB33d2rM2aNzz2.QY47UwUbwJ.wORkers.dEv",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "ZtB33d2rM2aNzz2.QY47UwUbwJ.wORkers.dEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-13"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.21.28.179",
-              "port": 2087,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "51162c7a-c289-4a6a-abdb-6629f9b515cf",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "2E5193ECDB3E7C78A4583EC313BECC2955647F024611DDB12C1F2366F0026C3F",
-            "serverName": "m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-14"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.20.47.174",
-              "port": 2096,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "daf31a20-feac-44f0-828b-385e0390fdf3",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "1917F5ACF478A9A5E3186A4C2FB1180091111C0B66C32524635A33F103CE9DBF",
-            "serverName": "dzpwoD64brKn.iw832H37y4.wOrKERS.dev",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "dzpwoD64brKn.iw832H37y4.wOrKERS.dev"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-15"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "172.66.40.139",
-              "port": 2096,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "a36e5da7-4832-4dd1-9db4-2801fcaf0f77",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "74A2747E179BA93F8310D0D358DB3B4F34A7D422A969F432BAD2519A2EF61F0F",
-            "serverName": "ltSxZP9c.eeft72lt9n.wORkers.DEV",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "ltSxZP9c.eeft72lt9n.wORkers.DEV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-16"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.26.6.38",
+              "address": "66.81.247.6",
               "port": 8443,
               "users": [
                 {
@@ -1910,7 +1676,7 @@
             "path": "/"
           }
         },
-        "tag": "prox-17"
+        "tag": "prox-11"
       },
       {
         "mux": {
@@ -1921,202 +1687,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.16.25.14",
-              "port": 2083,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "982c9326-9f29-4304-9c52-3e7f89113ed1",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "6BBDAFBED0CD18023AAC69659A29DD5B366D5C0916A0500B192DD08E976901CB",
-            "serverName": "K56661XBluFOAyumm.0mJtRGOAxO.woRkerS.dEv",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "K56661XBluFOAyumm.0mJtRGOAxO.woRkerS.dEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-18"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "172.66.133.31",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "0fbe6343-46de-4d6a-8fb6-60fb7151dc1a",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "CF01EB6BEF8F7648F2F1E16193CFC16401A5CD4A4CDAD1DBDA29B299DC6C4224",
-            "serverName": "s38bgJd3Rb230Hu.vBtvX2QPer.WOrkErS.DEV",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "s38bgJd3Rb230Hu.vBtvX2QPer.WOrkErS.DEV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-19"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.214.66",
-              "port": 2053,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "d33f5c14-93de-4f12-b3d5-02d5a0d2abc3",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "460F175440C2A3DAF9563D5567C79C4868BD32D1A0E840B10CDFA0670973842B",
-            "serverName": "HR1J3Hv2ad.d8sop4rGJR.worKers.DeV",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "HR1J3Hv2ad.d8sop4rGJR.worKers.DeV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-20"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.17.71.206",
-              "port": 2096,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "10f9e4aa-ac9a-4d65-89c9-2980747fa2e9",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "1B1C9051C9F6B0DAFDF905E25324F50DCB1BAA45AC9B03669B76B362A46CA10A",
-            "serverName": "5Pde8cUl2.KSyQOXSt0j.wORKERs.DEv",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "5Pde8cUl2.KSyQOXSt0j.wORKERs.DEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-21"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.26.8.225",
-              "port": 2053,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "0fef25b5-5d25-4791-8a40-1887b3537a6c",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "F43F9C9398BF147AE6AEAC8FA3200C4E62A8467BA67DF456C6BE04F7E5B805E3",
-            "serverName": "9uvvuqYe.644oKZhMeh.WOrkErs.dEv",
-            "show": false
-          },
-          "wsSettings": {
-            "headers": {
-              "Host": "9uvvuqYe.644oKZhMeh.WOrkErs.dEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-22"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.2.81",
+              "address": "172.64.147.50",
               "port": 8443,
               "users": [
                 {
@@ -2144,7 +1715,7 @@
             "path": "/"
           }
         },
-        "tag": "prox-23"
+        "tag": "prox-12"
       },
       {
         "mux": {
@@ -2155,7 +1726,397 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.26.10.19",
+              "address": "13.249.182.58",
+              "port": 2083,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "982c9326-9f29-4304-9c52-3e7f89113ed1",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "6BBDAFBED0CD18023AAC69659A29DD5B366D5C0916A0500B192DD08E976901CB",
+            "serverName": "K56661XBluFOAyumm.0mJtRGOAxO.woRkerS.dEv",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "K56661XBluFOAyumm.0mJtRGOAxO.woRkerS.dEv"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-13"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.31.170",
+              "port": 2087,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "4855c486-f7ad-44eb-9535-51b93866dcc0",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "A2CB3215C6E9F3232C76EF32AC05F4747902C1727E5E70D7AC98029646228598",
+            "serverName": "Vf143ypNzWYXHtb.cdqQKC945L.WorKeRS.dEv",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "Vf143ypNzWYXHtb.cdqQKC945L.WorKeRS.dEv"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-14"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.26.10.180",
+              "port": 2053,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "7ed03f3b-4969-4dde-a14e-adb25efdd54e",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "8F19808D6C1E4C045D248BCD1DF7BCFC0DA46DFFF6B26DF49582704A7B475C3A",
+            "serverName": "ZtB33d2rM2aNzz2.QY47UwUbwJ.wORkers.dEv",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "ZtB33d2rM2aNzz2.QY47UwUbwJ.wORkers.dEv"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-15"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.37.197",
+              "port": 2053,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "0fef25b5-5d25-4791-8a40-1887b3537a6c",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "F43F9C9398BF147AE6AEAC8FA3200C4E62A8467BA67DF456C6BE04F7E5B805E3",
+            "serverName": "9uvvuqYe.644oKZhMeh.WOrkErs.dEv",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "9uvvuqYe.644oKZhMeh.WOrkErs.dEv"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-16"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.21.12.47",
+              "port": 2096,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "daf31a20-feac-44f0-828b-385e0390fdf3",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "1917F5ACF478A9A5E3186A4C2FB1180091111C0B66C32524635A33F103CE9DBF",
+            "serverName": "dzpwoD64brKn.iw832H37y4.wOrKERS.dev",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "dzpwoD64brKn.iw832H37y4.wOrKERS.dev"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-17"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.12.15",
+              "port": 2096,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "a36e5da7-4832-4dd1-9db4-2801fcaf0f77",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "74A2747E179BA93F8310D0D358DB3B4F34A7D422A969F432BAD2519A2EF61F0F",
+            "serverName": "ltSxZP9c.eeft72lt9n.wORkers.DEV",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "ltSxZP9c.eeft72lt9n.wORkers.DEV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-18"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "208.103.161.16",
+              "port": 2053,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "8ccfaee8-d991-4218-8062-63c7a13c45e4",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "E85F0C8913ED6E4462C4CB2911E71A5A71096FBDB413A013854B034B9AC9A48A",
+            "serverName": "F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-19"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.21.92.93",
+              "port": 443,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "0fbe6343-46de-4d6a-8fb6-60fb7151dc1a",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "CF01EB6BEF8F7648F2F1E16193CFC16401A5CD4A4CDAD1DBDA29B299DC6C4224",
+            "serverName": "s38bgJd3Rb230Hu.vBtvX2QPer.WOrkErS.DEV",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "s38bgJd3Rb230Hu.vBtvX2QPer.WOrkErS.DEV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-20"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.16.239.191",
+              "port": 2087,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "51162c7a-c289-4a6a-abdb-6629f9b515cf",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "2E5193ECDB3E7C78A4583EC313BECC2955647F024611DDB12C1F2366F0026C3F",
+            "serverName": "m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-21"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.23.52",
+              "port": 8443,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "c992c498-40f8-4a87-9a1c-9e94f9ea1c07",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "4ECFE2546FDED03F5E652C1C83A5033F697E881286047F82BA307FA187FCFA4D",
+            "serverName": "rayAn09-KimCm71n-v1.RayAn-09.wORkers.DeV",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "rayAn09-KimCm71n-v1.RayAn-09.wORkers.DeV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-22"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.26.13.21",
               "port": 2096,
               "users": [
                 {
@@ -2179,6 +2140,45 @@
           "wsSettings": {
             "headers": {
               "Host": "7Wa4hbAU0Y62MGq.9e5c49HnA2.workErs.DeV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-23"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.17.72.206",
+              "port": 2083,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "cc94ddd9-6152-4d1c-be0c-efd28f82970d",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "0656BA07FC7B1DEF6FCE1B0B4D86BE7ACA2FD2814D5B81608D865AA698443EDE",
+            "serverName": "0EWComHw6DeMCY1.Cs64GFEEwV.WorkERS.deV",
+            "show": false
+          },
+          "wsSettings": {
+            "headers": {
+              "Host": "0EWComHw6DeMCY1.Cs64GFEEwV.WorkERS.deV"
             },
             "path": "/"
           }
@@ -2340,23 +2340,23 @@
     "dns": {
       "servers": [
         {
-          "address": "https://doh.dns.sb/dns-query",
+          "address": "https://dns64.dns.google/dns-query",
           "tag": "remote-dns-1"
         },
         {
-          "address": "https://doh.dns4all.eu/dns-query",
+          "address": "https://dns.sb/dns-query",
           "tag": "remote-dns-2"
         },
         {
-          "address": "quic://8.8.4.4",
+          "address": "quic://176.9.1.117",
           "tag": "remote-dns-3"
         },
         {
-          "address": "tls://dot.rethinkdns.com:853",
+          "address": "tls://dns-family.adguard.com:853",
           "tag": "remote-dns-4"
         },
         {
-          "address": "tcp://94.140.14.15:853",
+          "address": "https://dns64.cloudflare-dns.com/dns-query",
           "tag": "remote-dns-5"
         },
         {
@@ -2370,7 +2370,7 @@
           "skipFallback": false
         },
         {
-          "address": "78.157.42.101",
+          "address": "217.218.127.127",
           "domains": [
             "geosite:category-ir"
           ],
@@ -2380,7 +2380,7 @@
           "skipFallback": false
         },
         {
-          "address": "9.9.9.9",
+          "address": "94.140.14.14",
           "domains": [
             "geosite:category-ir"
           ],
@@ -2429,67 +2429,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.26.13.21",
-              "port": 2086,
-              "users": [
-                {
-                  "id": "454227b1-8d94-4a41-8ac4-22f2e742dba2",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "kaMRAN09-XZ9HE1-2.kamRan-09.wORKErs.dEV",
-            "path": "/"
-          }
-        },
-        "tag": "prox-1"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.41.9",
-              "port": 2082,
-              "users": [
-                {
-                  "id": "7903223b-e83f-40fb-9a25-a396f0cac074",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "LL7s0Dg7Ju8wBorH38.d9273dGlwc.woRKeRs.DEv",
-            "path": "/"
-          }
-        },
-        "tag": "prox-2"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.10.246",
+              "address": "104.16.213.131",
               "port": 8080,
               "users": [
                 {
@@ -2512,194 +2452,14 @@
             "path": "/"
           }
         },
-        "tag": "prox-3"
+        "tag": "prox-1"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "104.26.10.180",
-              "port": 2052,
-              "users": [
-                {
-                  "id": "edd53aac-946b-4308-a93b-b50d380b04e4",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "s9I33oeL.d39u4DvBm8.WOrkers.Dev",
-            "path": "/"
-          }
-        },
-        "tag": "prox-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.19.215.50",
-              "port": 2086,
-              "users": [
-                {
-                  "id": "f3379397-4bb6-4a70-a703-581946bacc00",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "n32I30gj.x6MnH84uDJ.woRkErs.deV",
-            "path": "/"
-          }
-        },
-        "tag": "prox-5"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.215.66",
-              "port": 2052,
-              "users": [
-                {
-                  "id": "c38134fd-10c6-4cd3-9dd1-675dad8a95e4",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "L4vK2xS56MOs9NL.Gs2IHPYDS0.WoRkERs.dEv",
-            "path": "/"
-          }
-        },
-        "tag": "prox-6"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.79.118",
-              "port": 80,
-              "users": [
-                {
-                  "id": "d00dabf9-6006-4802-852b-d3e601670833",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "DoAcT6ynUu.b6xf02Y9rr.WoRkErS.Dev",
-            "path": "/"
-          }
-        },
-        "tag": "prox-7"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.16.212.131",
-              "port": 2095,
-              "users": [
-                {
-                  "id": "32f0102d-5a9c-488c-8bfc-c22a9188b242",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "0MK5iEi1llv9.8Lil01Sv0Z.wORkeRS.DEV",
-            "path": "/"
-          }
-        },
-        "tag": "prox-8"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "172.64.148.60",
-              "port": 2052,
-              "users": [
-                {
-                  "id": "e08d23d8-269d-42b4-afc8-6695b1e0af93",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "X7sai8s455Rxfk.Bcv4W6emBT.woRKERs.DEV",
-            "path": "/"
-          }
-        },
-        "tag": "prox-9"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.21.12.47",
+              "address": "172.67.72.38",
               "port": 2086,
               "users": [
                 {
@@ -2722,18 +2482,18 @@
             "path": "/"
           }
         },
-        "tag": "prox-10"
+        "tag": "prox-2"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "104.18.3.60",
-              "port": 80,
+              "address": "172.64.153.85",
+              "port": 2052,
               "users": [
                 {
-                  "id": "6eb14ced-a81a-4c35-b242-72c18559127f",
+                  "id": "e08d23d8-269d-42b4-afc8-6695b1e0af93",
                   "encryption": "none",
                   "level": 8
                 }
@@ -2748,18 +2508,18 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "sPFQBg7QJD4.kamRaN-36.WorkeRS.dev",
+            "host": "X7sai8s455Rxfk.Bcv4W6emBT.woRKERs.DEV",
             "path": "/"
           }
         },
-        "tag": "prox-11"
+        "tag": "prox-3"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "104.18.5.250",
+              "address": "104.18.30.170",
               "port": 8880,
               "users": [
                 {
@@ -2782,74 +2542,14 @@
             "path": "/"
           }
         },
-        "tag": "prox-12"
+        "tag": "prox-4"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "172.66.0.243",
-              "port": 2095,
-              "users": [
-                {
-                  "id": "d4b1a90b-ed81-488a-bd05-bd6bf593d4b8",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "5PHeKZxCT5K.tlZyVr8YI7.wOrkERS.dEv",
-            "path": "/"
-          }
-        },
-        "tag": "prox-13"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "162.159.130.11",
-              "port": 8880,
-              "users": [
-                {
-                  "id": "fee2d5d9-4e05-43ee-8d2d-3bd9fbd419a2",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "0M1wzcrFTP.jQW0fnW3VH.WoRKeRs.DEv",
-            "path": "/"
-          }
-        },
-        "tag": "prox-14"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.17.11.109",
+              "address": "104.26.1.40",
               "port": 80,
               "users": [
                 {
@@ -2872,18 +2572,18 @@
             "path": "/"
           }
         },
-        "tag": "prox-15"
+        "tag": "prox-5"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "104.18.28.94",
-              "port": 2095,
+              "address": "66.81.247.250",
+              "port": 2052,
               "users": [
                 {
-                  "id": "28a2d39a-d3b2-49ca-ab6c-d4479d3fef08",
+                  "id": "edd53aac-946b-4308-a93b-b50d380b04e4",
                   "encryption": "none",
                   "level": 8
                 }
@@ -2898,18 +2598,48 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "KAmRAN07-L4Xbrq-1.kAmRan-07.WORkers.dEv",
+            "host": "s9I33oeL.d39u4DvBm8.WOrkers.Dev",
             "path": "/"
           }
         },
-        "tag": "prox-16"
+        "tag": "prox-6"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "172.64.153.85",
+              "address": "172.64.148.60",
+              "port": 2095,
+              "users": [
+                {
+                  "id": "32f0102d-5a9c-488c-8bfc-c22a9188b242",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "0MK5iEi1llv9.8Lil01Sv0Z.wORkeRS.DEV",
+            "path": "/"
+          }
+        },
+        "tag": "prox-7"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.66.40.179",
               "port": 8080,
               "users": [
                 {
@@ -2932,14 +2662,104 @@
             "path": "/"
           }
         },
-        "tag": "prox-17"
+        "tag": "prox-8"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "104.18.30.170",
+              "address": "172.66.131.207",
+              "port": 2082,
+              "users": [
+                {
+                  "id": "7903223b-e83f-40fb-9a25-a396f0cac074",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "LL7s0Dg7Ju8wBorH38.d9273dGlwc.woRKeRs.DEv",
+            "path": "/"
+          }
+        },
+        "tag": "prox-9"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.26.8.225",
+              "port": 80,
+              "users": [
+                {
+                  "id": "d00dabf9-6006-4802-852b-d3e601670833",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "DoAcT6ynUu.b6xf02Y9rr.WoRkErS.Dev",
+            "path": "/"
+          }
+        },
+        "tag": "prox-10"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.66.154.160",
+              "port": 2052,
+              "users": [
+                {
+                  "id": "c38134fd-10c6-4cd3-9dd1-675dad8a95e4",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "L4vK2xS56MOs9NL.Gs2IHPYDS0.WoRkERs.dEv",
+            "path": "/"
+          }
+        },
+        "tag": "prox-11"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.1.22",
               "port": 2082,
               "users": [
                 {
@@ -2962,18 +2782,18 @@
             "path": "/"
           }
         },
-        "tag": "prox-18"
+        "tag": "prox-12"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "172.67.75.168",
-              "port": 8880,
+              "address": "104.26.7.38",
+              "port": 2086,
               "users": [
                 {
-                  "id": "97c236ff-b70f-4ac6-bbb9-25b1ea92670e",
+                  "id": "454227b1-8d94-4a41-8ac4-22f2e742dba2",
                   "encryption": "none",
                   "level": 8
                 }
@@ -2988,18 +2808,18 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "19VGHkP0HhBM.R03OM2tJnz.WORkErS.dev",
+            "host": "kaMRAN09-XZ9HE1-2.kamRan-09.wORKErs.dEV",
             "path": "/"
           }
         },
-        "tag": "prox-19"
+        "tag": "prox-13"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "172.64.147.50",
+              "address": "173.245.59.100",
               "port": 2095,
               "users": [
                 {
@@ -3022,44 +2842,14 @@
             "path": "/eyJqdW5rIjoia05vcEE5U2ROUGNKNSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0="
           }
         },
-        "tag": "prox-20"
+        "tag": "prox-14"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "104.16.24.14",
-              "port": 2082,
-              "users": [
-                {
-                  "id": "21bdd9c2-64e4-4127-a80b-ecf41f2f8031",
-                  "encryption": "none",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "9hpPs8FS3A5708nXrh.04YS457hUG.wORKeRs.DEV",
-            "path": "/"
-          }
-        },
-        "tag": "prox-21"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "172.67.71.52",
+              "address": "104.18.116.57",
               "port": 8080,
               "users": [
                 {
@@ -3079,6 +2869,216 @@
           },
           "wsSettings": {
             "host": "E4HlraR4T2985ozc.3MeH0V7zFS.WoRKErs.DEV",
+            "path": "/"
+          }
+        },
+        "tag": "prox-15"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.17.135.117",
+              "port": 2086,
+              "users": [
+                {
+                  "id": "f3379397-4bb6-4a70-a703-581946bacc00",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "n32I30gj.x6MnH84uDJ.woRkErs.deV",
+            "path": "/"
+          }
+        },
+        "tag": "prox-16"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.28.129",
+              "port": 8880,
+              "users": [
+                {
+                  "id": "fee2d5d9-4e05-43ee-8d2d-3bd9fbd419a2",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "0M1wzcrFTP.jQW0fnW3VH.WoRKeRs.DEv",
+            "path": "/"
+          }
+        },
+        "tag": "prox-17"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.17.11.109",
+              "port": 80,
+              "users": [
+                {
+                  "id": "6eb14ced-a81a-4c35-b242-72c18559127f",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "sPFQBg7QJD4.kamRaN-36.WorkeRS.dev",
+            "path": "/"
+          }
+        },
+        "tag": "prox-18"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.66.135.165",
+              "port": 2095,
+              "users": [
+                {
+                  "id": "28a2d39a-d3b2-49ca-ab6c-d4479d3fef08",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "KAmRAN07-L4Xbrq-1.kAmRan-07.WORkers.dEv",
+            "path": "/"
+          }
+        },
+        "tag": "prox-19"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.26.11.180",
+              "port": 8880,
+              "users": [
+                {
+                  "id": "97c236ff-b70f-4ac6-bbb9-25b1ea92670e",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "19VGHkP0HhBM.R03OM2tJnz.WORkErS.dev",
+            "path": "/"
+          }
+        },
+        "tag": "prox-20"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "3.167.212.12",
+              "port": 2095,
+              "users": [
+                {
+                  "id": "d4b1a90b-ed81-488a-bd05-bd6bf593d4b8",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "5PHeKZxCT5K.tlZyVr8YI7.wOrkERS.dEv",
+            "path": "/"
+          }
+        },
+        "tag": "prox-21"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.64.150.59",
+              "port": 2082,
+              "users": [
+                {
+                  "id": "21bdd9c2-64e4-4127-a80b-ecf41f2f8031",
+                  "encryption": "none",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "9hpPs8FS3A5708nXrh.04YS457hUG.wORKeRs.DEV",
             "path": "/"
           }
         },
@@ -3363,403 +3363,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.18.29.129",
-              "port": 2082,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "21bdd9c2-64e4-4127-a80b-ecf41f2f8031",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "9hpPs8FS3A5708nXrh.04YS457hUG.wORKeRs.DEV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-1"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "172.66.40.179",
-              "port": 8080,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "6827438b-5064-4e18-b73d-b62ab6dde4ba",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "Sm8uxQk5G.8P4fjyb8sN.WOrKeRs.DEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-2"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "23.227.38.74",
-              "port": 2052,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "edd53aac-946b-4308-a93b-b50d380b04e4",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "s9I33oeL.d39u4DvBm8.WOrkers.Dev"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-3"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.17.134.117",
-              "port": 8080,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "91532c30-bce7-4dc8-a7be-51cd42e2def5",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "E4HlraR4T2985ozc.3MeH0V7zFS.WoRKErs.DEV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-4"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.4.250",
-              "port": 8880,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "fee2d5d9-4e05-43ee-8d2d-3bd9fbd419a2",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "0M1wzcrFTP.jQW0fnW3VH.WoRKeRs.DEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-5"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "172.64.146.80",
-              "port": 2052,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "c38134fd-10c6-4cd3-9dd1-675dad8a95e4",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "L4vK2xS56MOs9NL.Gs2IHPYDS0.WoRkERs.dEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-6"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "141.193.213.20",
-              "port": 2082,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "6e3723c2-c36c-49cb-a7de-6c4b681bf27b",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "ez5KsL5KcOklBO.yFz4BjZRM1.WORKers.dEV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-7"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.17.78.30",
-              "port": 80,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "6eb14ced-a81a-4c35-b242-72c18559127f",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "sPFQBg7QJD4.kamRaN-36.WorkeRS.dev"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-8"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.12.149",
-              "port": 8080,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "bed77005-ce0b-48f7-b7c5-1ad08e76bb2c",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "EU51IQWCU4sbOLCR.fpGXfmx8jA.WORKERS.DEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-9"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.26.0.40",
-              "port": 2052,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "e08d23d8-269d-42b4-afc8-6695b1e0af93",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "X7sai8s455Rxfk.Bcv4W6emBT.woRKERs.DEV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-10"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.17.79.30",
-              "port": 2082,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "7903223b-e83f-40fb-9a25-a396f0cac074",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "LL7s0Dg7Ju8wBorH38.d9273dGlwc.woRKeRs.DEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-11"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "172.67.190.225",
-              "port": 2095,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "32f0102d-5a9c-488c-8bfc-c22a9188b242",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "0MK5iEi1llv9.8Lil01Sv0Z.wORkeRS.DEV"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-12"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.16.182.73",
+              "address": "104.18.29.234",
               "port": 80,
               "users": [
                 {
@@ -3781,7 +3385,7 @@
             "path": "/"
           }
         },
-        "tag": "prox-13"
+        "tag": "prox-1"
       },
       {
         "mux": {
@@ -3792,172 +3396,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.17.12.109",
-              "port": 80,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "d00dabf9-6006-4802-852b-d3e601670833",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "DoAcT6ynUu.b6xf02Y9rr.WoRkErS.Dev"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-14"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.21.10.136",
-              "port": 2095,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "d4b1a90b-ed81-488a-bd05-bd6bf593d4b8",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "5PHeKZxCT5K.tlZyVr8YI7.wOrkERS.dEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-15"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.16.97.104",
-              "port": 8880,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "97c236ff-b70f-4ac6-bbb9-25b1ea92670e",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "19VGHkP0HhBM.R03OM2tJnz.WORkErS.dev"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-16"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.18.28.7",
-              "port": 2095,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "28a2d39a-d3b2-49ca-ab6c-d4479d3fef08",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "KAmRAN07-L4Xbrq-1.kAmRan-07.WORkers.dEv"
-            },
-            "path": "/"
-          }
-        },
-        "tag": "prox-17"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.26.5.138",
-              "port": 2095,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "fef953ec-b8b1-4e16-92bf-102175b83a77",
-                  "level": 8
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "wsSettings": {
-            "headers": {
-              "Host": "ftVuyo4VtRmQHgk.KAmrAn-3.woRKeRS.dEV"
-            },
-            "path": "/eyJqdW5rIjoia05vcEE5U2ROUGNKNSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0="
-          }
-        },
-        "tag": "prox-18"
-      },
-      {
-        "mux": {
-          "concurrency": -1,
-          "enabled": false
-        },
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "172.67.73.66",
+              "address": "104.18.3.81",
               "port": 8880,
               "users": [
                 {
@@ -3979,7 +3418,7 @@
             "path": "/"
           }
         },
-        "tag": "prox-19"
+        "tag": "prox-2"
       },
       {
         "mux": {
@@ -3990,13 +3429,13 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.18.8.242",
-              "port": 2086,
+              "address": "104.18.30.162",
+              "port": 2052,
               "users": [
                 {
                   "encryption": "none",
                   "flow": "",
-                  "id": "454227b1-8d94-4a41-8ac4-22f2e742dba2",
+                  "id": "c38134fd-10c6-4cd3-9dd1-675dad8a95e4",
                   "level": 8
                 }
               ]
@@ -4007,12 +3446,12 @@
           "network": "ws",
           "wsSettings": {
             "headers": {
-              "Host": "kaMRAN09-XZ9HE1-2.kamRan-09.wORKErs.dEV"
+              "Host": "L4vK2xS56MOs9NL.Gs2IHPYDS0.WoRkERs.dEv"
             },
             "path": "/"
           }
         },
-        "tag": "prox-20"
+        "tag": "prox-3"
       },
       {
         "mux": {
@@ -4023,7 +3462,73 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.18.23.52",
+              "address": "104.17.12.109",
+              "port": 2095,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "d4b1a90b-ed81-488a-bd05-bd6bf593d4b8",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "5PHeKZxCT5K.tlZyVr8YI7.wOrkERS.dEv"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-4"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.67.71.52",
+              "port": 2082,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "7903223b-e83f-40fb-9a25-a396f0cac074",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "LL7s0Dg7Ju8wBorH38.d9273dGlwc.woRKeRs.DEv"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-5"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.28.234",
               "port": 2086,
               "users": [
                 {
@@ -4045,7 +3550,7 @@
             "path": "/"
           }
         },
-        "tag": "prox-21"
+        "tag": "prox-6"
       },
       {
         "mux": {
@@ -4056,7 +3561,40 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.18.33.45",
+              "address": "104.16.24.14",
+              "port": 2052,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "edd53aac-946b-4308-a93b-b50d380b04e4",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "s9I33oeL.d39u4DvBm8.WOrkers.Dev"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-7"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.41.145",
               "port": 2086,
               "users": [
                 {
@@ -4074,6 +3612,468 @@
           "wsSettings": {
             "headers": {
               "Host": "DarYa-e4o6Co27-v2.DarYa-f6c.workErs.deV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-8"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.29.104",
+              "port": 2082,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "6e3723c2-c36c-49cb-a7de-6c4b681bf27b",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "ez5KsL5KcOklBO.yFz4BjZRM1.WORKers.dEV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-9"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.35.46",
+              "port": 8080,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "91532c30-bce7-4dc8-a7be-51cd42e2def5",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "E4HlraR4T2985ozc.3MeH0V7zFS.WoRKErs.DEV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-10"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.26.8.90",
+              "port": 2082,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "21bdd9c2-64e4-4127-a80b-ecf41f2f8031",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "9hpPs8FS3A5708nXrh.04YS457hUG.wORKeRs.DEV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-11"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.40.45",
+              "port": 80,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "6eb14ced-a81a-4c35-b242-72c18559127f",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "sPFQBg7QJD4.kamRaN-36.WorkeRS.dev"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-12"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.67.190.225",
+              "port": 8080,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "bed77005-ce0b-48f7-b7c5-1ad08e76bb2c",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "EU51IQWCU4sbOLCR.fpGXfmx8jA.WORKERS.DEv"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-13"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.8.15",
+              "port": 2095,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "fef953ec-b8b1-4e16-92bf-102175b83a77",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "ftVuyo4VtRmQHgk.KAmrAn-3.woRKeRS.dEV"
+            },
+            "path": "/eyJqdW5rIjoia05vcEE5U2ROUGNKNSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0="
+          }
+        },
+        "tag": "prox-14"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "173.245.58.100",
+              "port": 2095,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "32f0102d-5a9c-488c-8bfc-c22a9188b242",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "0MK5iEi1llv9.8Lil01Sv0Z.wORkeRS.DEV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-15"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.16.6.189",
+              "port": 2086,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "454227b1-8d94-4a41-8ac4-22f2e742dba2",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "kaMRAN09-XZ9HE1-2.kamRan-09.wORKErs.dEV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-16"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.67.131.125",
+              "port": 2052,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "e08d23d8-269d-42b4-afc8-6695b1e0af93",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "X7sai8s455Rxfk.Bcv4W6emBT.woRKERs.DEV"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-17"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.66.0.187",
+              "port": 8880,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "97c236ff-b70f-4ac6-bbb9-25b1ea92670e",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "19VGHkP0HhBM.R03OM2tJnz.WORkErS.dev"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-18"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.67.204.251",
+              "port": 8880,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "fee2d5d9-4e05-43ee-8d2d-3bd9fbd419a2",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "0M1wzcrFTP.jQW0fnW3VH.WoRKeRs.DEv"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-19"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.64.152.210",
+              "port": 2095,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "28a2d39a-d3b2-49ca-ab6c-d4479d3fef08",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "KAmRAN07-L4Xbrq-1.kAmRan-07.WORkers.dEv"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-20"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.18.14.75",
+              "port": 80,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "d00dabf9-6006-4802-852b-d3e601670833",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "DoAcT6ynUu.b6xf02Y9rr.WoRkErS.Dev"
+            },
+            "path": "/"
+          }
+        },
+        "tag": "prox-21"
+      },
+      {
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "13.249.182.117",
+              "port": 8080,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "6827438b-5064-4e18-b73d-b62ab6dde4ba",
+                  "level": 8
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "wsSettings": {
+            "headers": {
+              "Host": "Sm8uxQk5G.8P4fjyb8sN.WOrKeRs.DEv"
             },
             "path": "/"
           }
@@ -4235,23 +4235,23 @@
     "dns": {
       "servers": [
         {
-          "address": "https://freedns.controld.com/ads",
+          "address": "https://dns.nextdns.io/a27ca4",
           "tag": "remote-dns-1"
         },
         {
-          "address": "https://185.222.222.222/dns-query",
+          "address": "https://dns-6.dns-2-a99.workers.dev/dns-query",
           "tag": "remote-dns-2"
         },
         {
-          "address": "https://8.8.4.4/dns-query",
+          "address": "quic://blank.dnsforge.de",
           "tag": "remote-dns-3"
         },
         {
-          "address": "quic://49.12.43.208",
+          "address": "https://doh.lacontrevoie.fr/dns-query",
           "tag": "remote-dns-4"
         },
         {
-          "address": "tls://dns.yandex.ru:853",
+          "address": "tls://doh-jp.blahdns.com:853",
           "tag": "remote-dns-5"
         },
         {
@@ -4265,7 +4265,7 @@
           "skipFallback": false
         },
         {
-          "address": "178.22.122.100",
+          "address": "217.218.127.127",
           "domains": [
             "geosite:category-ir"
           ],
@@ -4275,7 +4275,7 @@
           "skipFallback": false
         },
         {
-          "address": "94.140.15.15",
+          "address": "208.67.220.220",
           "domains": [
             "geosite:category-ir"
           ],
@@ -4324,7 +4324,7 @@
         "settings": {
           "servers": [
             {
-              "address": "104.18.8.15",
+              "address": "104.18.33.217",
               "port": 2096,
               "password": "v+3fLF%5DoCjf%5BNNb4",
               "level": 8
@@ -4356,71 +4356,7 @@
         "settings": {
           "servers": [
             {
-              "address": "104.26.7.214",
-              "port": 2096,
-              "password": "1I1RBlubShdB",
-              "level": 8
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "rAyAn50-46fXkG0M-T1.rAyAn-50.WoRkErS.DeV",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "87F73A7D3240EFE92E7F5BF041E55F74BBB3F81F4F7CB04F021630FB277862C4",
-            "serverName": "rAyAn50-46fXkG0M-T1.rAyAn-50.WoRkErS.DeV",
-            "show": false
-          }
-        },
-        "tag": "prox-2"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "208.103.161.16",
-              "port": 2053,
-              "password": "DshW5O0mdNDw",
-              "level": 8
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "raYan85-9vyq3Pln-t2.rAyan-85.wOrkErs.dEv",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "A94C8981060603E663AF1186DF0EF506A82B5F2FDC43DB4A4706640569495154",
-            "serverName": "raYan85-9vyq3Pln-t2.rAyan-85.wOrkErs.dEv",
-            "show": false
-          }
-        },
-        "tag": "prox-3"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "3.167.212.4",
+              "address": "104.16.163.32",
               "port": 443,
               "password": "GABTmlZTPGtULi",
               "level": 8
@@ -4445,46 +4381,14 @@
             "show": false
           }
         },
-        "tag": "prox-4"
+        "tag": "prox-2"
       },
       {
         "protocol": "trojan",
         "settings": {
           "servers": [
             {
-              "address": "104.18.13.149",
-              "port": 2053,
-              "password": "JisMsQGY9sxb",
-              "level": 8
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "rAyAn56-8NtY1Ih4-T1.rAyAn-56.WoRkErS.DeV",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "7B57E6AEDE561B0FEAA4309A2DEBF8545ADEE473AFAD093F01AB4E8FD8F511D4",
-            "serverName": "rAyAn56-8NtY1Ih4-T1.rAyAn-56.WoRkErS.DeV",
-            "show": false
-          }
-        },
-        "tag": "prox-5"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "104.18.2.115",
+              "address": "64.239.109.1",
               "port": 8443,
               "password": "PzZtXWIwxfAt",
               "level": 8
@@ -4509,14 +4413,78 @@
             "show": false
           }
         },
-        "tag": "prox-6"
+        "tag": "prox-3"
       },
       {
         "protocol": "trojan",
         "settings": {
           "servers": [
             {
-              "address": "104.26.9.90",
+              "address": "172.66.166.3",
+              "port": 2053,
+              "password": "DshW5O0mdNDw",
+              "level": 8
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "raYan85-9vyq3Pln-t2.rAyan-85.wOrkErs.dEv",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "A94C8981060603E663AF1186DF0EF506A82B5F2FDC43DB4A4706640569495154",
+            "serverName": "raYan85-9vyq3Pln-t2.rAyan-85.wOrkErs.dEv",
+            "show": false
+          }
+        },
+        "tag": "prox-4"
+      },
+      {
+        "protocol": "trojan",
+        "settings": {
+          "servers": [
+            {
+              "address": "104.16.97.104",
+              "port": 2096,
+              "password": "1I1RBlubShdB",
+              "level": 8
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "rAyAn50-46fXkG0M-T1.rAyAn-50.WoRkErS.DeV",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "87F73A7D3240EFE92E7F5BF041E55F74BBB3F81F4F7CB04F021630FB277862C4",
+            "serverName": "rAyAn50-46fXkG0M-T1.rAyAn-50.WoRkErS.DeV",
+            "show": false
+          }
+        },
+        "tag": "prox-5"
+      },
+      {
+        "protocol": "trojan",
+        "settings": {
+          "servers": [
+            {
+              "address": "104.19.215.50",
               "port": 443,
               "password": "wpNjfEnWDzGn",
               "level": 8
@@ -4541,6 +4509,38 @@
             "show": false
           }
         },
+        "tag": "prox-6"
+      },
+      {
+        "protocol": "trojan",
+        "settings": {
+          "servers": [
+            {
+              "address": "104.19.216.50",
+              "port": 2053,
+              "password": "JisMsQGY9sxb",
+              "level": 8
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "rAyAn56-8NtY1Ih4-T1.rAyAn-56.WoRkErS.DeV",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "7B57E6AEDE561B0FEAA4309A2DEBF8545ADEE473AFAD093F01AB4E8FD8F511D4",
+            "serverName": "rAyAn56-8NtY1Ih4-T1.rAyAn-56.WoRkErS.DeV",
+            "show": false
+          }
+        },
         "tag": "prox-7"
       },
       {
@@ -4548,103 +4548,7 @@
         "settings": {
           "servers": [
             {
-              "address": "104.20.26.187",
-              "port": 2083,
-              "password": "186P2ILMgiQY",
-              "level": 8
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "rAyAn53-p9qJmMpG-T2.rAyAn-53.WoRkErS.DeV",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "76AA2D129F8B16699ACD5DF57F6201EBF496FDA89EC613CEE0360285D078EBD2",
-            "serverName": "rAyAn53-p9qJmMpG-T2.rAyAn-53.WoRkErS.DeV",
-            "show": false
-          }
-        },
-        "tag": "prox-8"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "172.66.167.186",
-              "port": 2087,
-              "password": "jmxzRdZGnYBS",
-              "level": 8
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "rayaN58-17Ab5mUz-t3.rAyan-58.workErs.dEv",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "83828F96F93C65BF01B21DFB7BD5AF7C0C58DA9BACD72AD25DB25D8F110ED89D",
-            "serverName": "rayaN58-17Ab5mUz-t3.rAyan-58.workErs.dEv",
-            "show": false
-          }
-        },
-        "tag": "prox-9"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "104.17.135.117",
-              "port": 8443,
-              "password": "KylwQXFg1rWi",
-              "level": 8
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "rAyan62-w7fNnix0-t1.rayAn-62.wOrkers.deV",
-            "path": "/"
-          },
-          "tlsSettings": {
-            "allowInsecure": false,
-            "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "0DFA360F7DCD2A003BB470C50501F36C35984D17FC7F1B49F1D89F2019E05EA8",
-            "serverName": "rAyan62-w7fNnix0-t1.rayAn-62.wOrkers.deV",
-            "show": false
-          }
-        },
-        "tag": "prox-10"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "3.167.212.53",
+              "address": "104.24.197.20",
               "port": 2087,
               "password": "JGFjh2k1TlE7",
               "level": 8
@@ -4669,14 +4573,78 @@
             "show": false
           }
         },
-        "tag": "prox-11"
+        "tag": "prox-8"
       },
       {
         "protocol": "trojan",
         "settings": {
           "servers": [
             {
-              "address": "104.18.23.51",
+              "address": "104.21.44.234",
+              "port": 2083,
+              "password": "186P2ILMgiQY",
+              "level": 8
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "rAyAn53-p9qJmMpG-T2.rAyAn-53.WoRkErS.DeV",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "76AA2D129F8B16699ACD5DF57F6201EBF496FDA89EC613CEE0360285D078EBD2",
+            "serverName": "rAyAn53-p9qJmMpG-T2.rAyAn-53.WoRkErS.DeV",
+            "show": false
+          }
+        },
+        "tag": "prox-9"
+      },
+      {
+        "protocol": "trojan",
+        "settings": {
+          "servers": [
+            {
+              "address": "104.16.143.237",
+              "port": 2087,
+              "password": "jmxzRdZGnYBS",
+              "level": 8
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "rayaN58-17Ab5mUz-t3.rAyan-58.workErs.dEv",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "83828F96F93C65BF01B21DFB7BD5AF7C0C58DA9BACD72AD25DB25D8F110ED89D",
+            "serverName": "rayaN58-17Ab5mUz-t3.rAyan-58.workErs.dEv",
+            "show": false
+          }
+        },
+        "tag": "prox-10"
+      },
+      {
+        "protocol": "trojan",
+        "settings": {
+          "servers": [
+            {
+              "address": "172.66.43.117",
               "port": 2083,
               "password": "hF0FHV94pZl0",
               "level": 8
@@ -4698,6 +4666,38 @@
             "fingerprint": "chrome",
             "pinnedPeerCertSha256": "0D435F5DEC02F08E452F66A15AD270F3CEFBDDF8C9A91459ABE2B36C01620FE8",
             "serverName": "rayAn60-zWj2dfrl-t2.rAYan-60.woRKers.dEV",
+            "show": false
+          }
+        },
+        "tag": "prox-11"
+      },
+      {
+        "protocol": "trojan",
+        "settings": {
+          "servers": [
+            {
+              "address": "104.18.5.54",
+              "port": 8443,
+              "password": "KylwQXFg1rWi",
+              "level": 8
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "rAyan62-w7fNnix0-t1.rayAn-62.wOrkers.deV",
+            "path": "/"
+          },
+          "tlsSettings": {
+            "allowInsecure": false,
+            "fingerprint": "chrome",
+            "pinnedPeerCertSha256": "0DFA360F7DCD2A003BB470C50501F36C35984D17FC7F1B49F1D89F2019E05EA8",
+            "serverName": "rAyan62-w7fNnix0-t1.rayAn-62.wOrkers.deV",
             "show": false
           }
         },
@@ -4830,23 +4830,23 @@
     "dns": {
       "servers": [
         {
-          "address": "https://dns.nextdns.io/a27ca4",
+          "address": "https://doh.dns.sb/dns-query",
           "tag": "remote-dns-1"
         },
         {
-          "address": "https://dns.kernel-error.de/dns-query",
+          "address": "https://94.140.14.14/dns-query",
           "tag": "remote-dns-2"
         },
         {
-          "address": "quic://ahadns.com",
+          "address": "quic://doh-jp.blahdns.com",
           "tag": "remote-dns-3"
         },
         {
-          "address": "tls://dns-family.adguard.com:853",
+          "address": "tls://cloudflare-dns.com:853",
           "tag": "remote-dns-4"
         },
         {
-          "address": "https://dns10.quad9.net/dns-query",
+          "address": "tcp://9.9.9.11:853",
           "tag": "remote-dns-5"
         },
         {
@@ -4860,7 +4860,7 @@
           "skipFallback": false
         },
         {
-          "address": "5.200.200.200",
+          "address": "10.202.10.102",
           "domains": [
             "geosite:category-ir"
           ],
@@ -4919,7 +4919,57 @@
         "settings": {
           "servers": [
             {
-              "address": "104.18.3.115",
+              "address": "104.18.11.246",
+              "port": 8880,
+              "password": "V7HGnI6em8CJ",
+              "level": 8
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "shaKira2025-v0tju012-t1.sHakIra2025.workERs.deV",
+            "path": "/"
+          }
+        },
+        "tag": "prox-1"
+      },
+      {
+        "protocol": "trojan",
+        "settings": {
+          "servers": [
+            {
+              "address": "104.18.13.15",
+              "port": 8880,
+              "password": "fgjtrJ5zLaIU",
+              "level": 8
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "raYAn06-Qnd76Yvo-t1.raYAn-06.worKErs.dEV",
+            "path": "/"
+          }
+        },
+        "tag": "prox-2"
+      },
+      {
+        "protocol": "trojan",
+        "settings": {
+          "servers": [
+            {
+              "address": "104.18.37.228",
               "port": 2052,
               "password": "HV%40dn3o&%7B",
               "level": 8
@@ -4937,14 +4987,14 @@
             "path": "/eyJqdW5rIjoiaEVrVjVCdUN5dFFyZE81MiIsInByb3RvY29sIjoidHIiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0="
           }
         },
-        "tag": "prox-1"
+        "tag": "prox-3"
       },
       {
         "protocol": "trojan",
         "settings": {
           "servers": [
             {
-              "address": "172.67.68.208",
+              "address": "172.67.70.237",
               "port": 2052,
               "password": "KxozFJ1V2SiU",
               "level": 8
@@ -4962,56 +5012,6 @@
             "path": "/"
           }
         },
-        "tag": "prox-2"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "104.17.73.206",
-              "port": 2082,
-              "password": "kpCNI6319HKa",
-              "level": 8
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "rAyaN08-o10cqW6u-t1.raYan-08.wOrkErs.dEV",
-            "path": "/"
-          }
-        },
-        "tag": "prox-3"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "66.33.60.130",
-              "port": 2095,
-              "password": "EjBOuETBrR3N",
-              "level": 8
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "doEq91r6hg-fzSn7cpE-t3.doeQ91r6Hg.WorkErs.dEV",
-            "path": "/"
-          }
-        },
         "tag": "prox-4"
       },
       {
@@ -5019,7 +5019,7 @@
         "settings": {
           "servers": [
             {
-              "address": "104.16.213.131",
+              "address": "104.16.142.237",
               "port": 2086,
               "password": "vMHxpPhmxUGE",
               "level": 8
@@ -5044,9 +5044,9 @@
         "settings": {
           "servers": [
             {
-              "address": "172.66.138.120",
-              "port": 2082,
-              "password": "NsQqXEkfonHC",
+              "address": "172.64.154.39",
+              "port": 2095,
+              "password": "EjBOuETBrR3N",
               "level": 8
             }
           ]
@@ -5058,7 +5058,7 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "paRanDeh-vMdc15kt-t3.paRAndeh-9b9.WorkeRs.deV",
+            "host": "doEq91r6hg-fzSn7cpE-t3.doeQ91r6Hg.WorkErs.dEV",
             "path": "/"
           }
         },
@@ -5069,9 +5069,9 @@
         "settings": {
           "servers": [
             {
-              "address": "172.67.155.3",
-              "port": 8880,
-              "password": "V7HGnI6em8CJ",
+              "address": "162.159.130.11",
+              "port": 2082,
+              "password": "kpCNI6319HKa",
               "level": 8
             }
           ]
@@ -5083,7 +5083,7 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "shaKira2025-v0tju012-t1.sHakIra2025.workERs.deV",
+            "host": "rAyaN08-o10cqW6u-t1.raYan-08.wOrkErs.dEV",
             "path": "/"
           }
         },
@@ -5094,9 +5094,9 @@
         "settings": {
           "servers": [
             {
-              "address": "104.16.56.10",
-              "port": 8080,
-              "password": "wCxoDFUBrRHL",
+              "address": "172.66.137.170",
+              "port": 80,
+              "password": "jUJYfIUDX2xW",
               "level": 8
             }
           ]
@@ -5108,7 +5108,7 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "pOisedfInchnLat-AhkyDOp7-t1.poiSed-fInch-nlat.wOrkers.Dev",
+            "host": "sAbz-phZi6221-t3.saBz-66e.woRKers.dEV",
             "path": "/"
           }
         },
@@ -5119,7 +5119,7 @@
         "settings": {
           "servers": [
             {
-              "address": "104.18.2.26",
+              "address": "104.18.0.51",
               "port": 8080,
               "password": "HSX8kapctHBx",
               "level": 8
@@ -5144,9 +5144,9 @@
         "settings": {
           "servers": [
             {
-              "address": "172.67.71.23",
-              "port": 80,
-              "password": "jUJYfIUDX2xW",
+              "address": "104.18.5.250",
+              "port": 2082,
+              "password": "NsQqXEkfonHC",
               "level": 8
             }
           ]
@@ -5158,7 +5158,7 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "sAbz-phZi6221-t3.saBz-66e.woRKers.dEV",
+            "host": "paRanDeh-vMdc15kt-t3.paRAndeh-9b9.WorkeRs.deV",
             "path": "/"
           }
         },
@@ -5169,7 +5169,32 @@
         "settings": {
           "servers": [
             {
-              "address": "104.18.37.197",
+              "address": "104.17.78.30",
+              "port": 80,
+              "password": "AtfcIAsOBFmQ",
+              "level": 8
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "jaHIpa-s8zltf9c-t2.JAhipa.woRKers.deV",
+            "path": "/"
+          }
+        },
+        "tag": "prox-11"
+      },
+      {
+        "protocol": "trojan",
+        "settings": {
+          "servers": [
+            {
+              "address": "104.20.31.232",
               "port": 80,
               "password": "GABTmlZTPGtULi",
               "level": 8
@@ -5187,14 +5212,39 @@
             "path": "/"
           }
         },
-        "tag": "prox-11"
+        "tag": "prox-12"
       },
       {
         "protocol": "trojan",
         "settings": {
           "servers": [
             {
-              "address": "104.16.231.132",
+              "address": "104.18.31.78",
+              "port": 8080,
+              "password": "wCxoDFUBrRHL",
+              "level": 8
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "none",
+          "sockopt": {
+            "domainStrategy": "UseIPv4v6"
+          },
+          "wsSettings": {
+            "host": "pOisedfInchnLat-AhkyDOp7-t1.poiSed-fInch-nlat.wOrkers.Dev",
+            "path": "/"
+          }
+        },
+        "tag": "prox-13"
+      },
+      {
+        "protocol": "trojan",
+        "settings": {
+          "servers": [
+            {
+              "address": "104.21.74.214",
               "port": 8080,
               "password": "wYJRP6yS24Cq",
               "level": 8
@@ -5212,56 +5262,6 @@
             "path": "/"
           }
         },
-        "tag": "prox-12"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "104.16.169.120",
-              "port": 8880,
-              "password": "fgjtrJ5zLaIU",
-              "level": 8
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "raYAn06-Qnd76Yvo-t1.raYAn-06.worKErs.dEV",
-            "path": "/"
-          }
-        },
-        "tag": "prox-13"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "172.64.146.111",
-              "port": 2086,
-              "password": "pgv%5DyReX(%5DoSFp+v",
-              "level": 8
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "none",
-          "sockopt": {
-            "domainStrategy": "UseIPv4v6"
-          },
-          "wsSettings": {
-            "host": "fLAt-mode-1602.kamRAN-21.wOrKErS.deV",
-            "path": "/eyJqdW5rIjoiZlc0YVNLa0pyeXhDRHh0ZiIsInByb3RvY29sIjoidHIiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0="
-          }
-        },
         "tag": "prox-14"
       },
       {
@@ -5269,7 +5269,7 @@
         "settings": {
           "servers": [
             {
-              "address": "162.159.152.4",
+              "address": "104.18.15.201",
               "port": 2095,
               "password": "Kw_(mmv%7BvdtKF+au",
               "level": 8
@@ -5294,9 +5294,9 @@
         "settings": {
           "servers": [
             {
-              "address": "104.18.34.171",
-              "port": 80,
-              "password": "AtfcIAsOBFmQ",
+              "address": "104.18.4.54",
+              "port": 2086,
+              "password": "pgv%5DyReX(%5DoSFp+v",
               "level": 8
             }
           ]
@@ -5308,8 +5308,8 @@
             "domainStrategy": "UseIPv4v6"
           },
           "wsSettings": {
-            "host": "jaHIpa-s8zltf9c-t2.JAhipa.woRKers.deV",
-            "path": "/"
+            "host": "fLAt-mode-1602.kamRAN-21.wOrKErS.deV",
+            "path": "/eyJqdW5rIjoiZlc0YVNLa0pyeXhDRHh0ZiIsInByb3RvY29sIjoidHIiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0="
           }
         },
         "tag": "prox-16"
@@ -5441,23 +5441,23 @@
     "dns": {
       "servers": [
         {
-          "address": "https://doh.sb/dns-query",
+          "address": "https://dns.quad9.net/dns-query",
           "tag": "remote-dns-1"
         },
         {
-          "address": "https://dns-2.dns-1.workers.dev/dns-query",
+          "address": "https://protective.joindns4.eu/dns-query",
           "tag": "remote-dns-2"
         },
         {
-          "address": "quic://dns.nextdns.io",
+          "address": "tcp://208.67.220.2:853",
           "tag": "remote-dns-3"
         },
         {
-          "address": "https://ada.openbld.net/dns-query",
+          "address": "https://m-k-8.multi-dns-2.workers.dev/dns-query",
           "tag": "remote-dns-4"
         },
         {
-          "address": "tcp://156.154.71.1:853",
+          "address": "quic://94.140.15.16",
           "tag": "remote-dns-5"
         },
         {
@@ -5471,7 +5471,7 @@
           "skipFallback": false
         },
         {
-          "address": "178.22.122.100",
+          "address": "217.218.127.127",
           "domains": [
             "geosite:category-ir"
           ],
@@ -5481,7 +5481,7 @@
           "skipFallback": false
         },
         {
-          "address": "1.0.0.1",
+          "address": "1.1.1.1",
           "domains": [
             "geosite:category-ir"
           ],
@@ -5530,7 +5530,7 @@
         "settings": {
           "servers": [
             {
-              "address": "82.38.31.191",
+              "address": "82.38.31.181",
               "level": 8,
               "method": "chacha20-ietf-poly1305",
               "ota": false,
@@ -5720,13 +5720,13 @@
           },
           "vnext": [
             {
-              "address": "104.18.178.120",
-              "port": 2053,
+              "address": "3.167.212.4",
+              "port": 443,
               "users": [
                 {
                   "encryption": "none",
                   "flow": "",
-                  "id": "0fef25b5-5d25-4791-8a40-1887b3537a6c",
+                  "id": "528dbfe8-d8bc-4fc6-b043-7f8997cffbfe",
                   "level": 8,
                   "security": "auto"
                 }
@@ -5743,16 +5743,16 @@
             "echForceQuery": "",
             "echServerKeys": "",
             "fingerprint": "chrome",
-            "pinnedPeerCertSha256": "F43F9C9398BF147AE6AEAC8FA3200C4E62A8467BA67DF456C6BE04F7E5B805E3",
+            "pinnedPeerCertSha256": "0DC55E6456B7374E3E74034F5B781052FC2B512F2B2D47098E3854E56FA483EF",
             "publicKey": "",
-            "serverName": "9uvvuqYe.644oKZhMeh.WOrkErs.dEv",
+            "serverName": "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV",
             "shortId": "",
             "show": false,
             "spiderX": ""
           },
           "wsSettings": {
             "headers": {
-              "Host": "9uvvuqYe.644oKZhMeh.WOrkErs.dEv"
+              "Host": "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
             },
             "path": "/"
           },
